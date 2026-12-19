@@ -96,7 +96,7 @@ const updateTaskStatus = async (req, res) => {
       .populate("assignedTo", "name email")
       .populate("createdBy", "name email");
 
-    res.status(201).json(populatedTask);
+    res.status(200).json(populatedTask);
   } catch (error) {
     res.status(500).json({
       message: error.message,

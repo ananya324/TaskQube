@@ -15,7 +15,7 @@ export const AuthProvider = ({ children }) => {
         if (token) {
             getMe()
                 .then((data) => {
-                    setUser(data); // not data.user
+                    setUser(data); 
                     initSocket(token);
                 })
                 .catch(() => {
@@ -29,7 +29,7 @@ export const AuthProvider = ({ children }) => {
 
     const login = async (credentials) => {
         const data = await loginUser(credentials);
-        console.log("Login response:", data); // ADD THIS
+        console.log("Login response:", data); 
         const { token, ...user } = data;
         localStorage.setItem("token", token);
         setUser(user);

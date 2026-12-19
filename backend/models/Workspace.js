@@ -8,7 +8,7 @@ const workspaceSchema = new mongoose.Schema({
     description: {
         type: String,
         default: "",
-    },
+    },  //ObjectId stores the referenced user's ID, not their entire user document.
     owner: {
         type: mongoose.Schema.Types.ObjectId,
         ref: "User",
