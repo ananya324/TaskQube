@@ -1,7 +1,7 @@
 const Workspace = require("../models/Workspace");
 const User = require("../models/User");
-const generateRoomCode = require("../utils/generateRoomCode");
 const Activity = require("../models/Activity");
+const logActivity = require("../utils/logActivity");
 const {
   createWorkspaceService,
 } = require("../services/workspace.service");

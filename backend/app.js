@@ -33,17 +33,14 @@ app.use("/api/workspaces", workspaceRoutes);
 app.use("/api/tasks", taskRoutes);
 app.use("/api/notes", noteRoutes);
 app.use("/api/reminders", reminderRoutes);
-app.use(errorHandler);
 app.use(apiLimiter);
 app.use("/api/ai", aiRoutes);
 app.use("/api/messages", messageRoutes);
 app.use("/api/workspaces", joinRequestRoutes);
 
-
-
-
 app.get("/", (req, res) => {
   res.send("API Running...");
 });
 
+app.use(errorHandler);
 module.exports = app;
